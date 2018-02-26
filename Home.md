@@ -3,4 +3,10 @@
 
 Nemo will bring a whole new level to the social music platforms. Coming with the new really dynamic features, users could easily follow artists, friends and their actions from their timeline. Playlist and song sharing become really practical in Nemo. Users will be able to experience the both social media platform and music platform at the same time. 
 
+Group Members:
+Ali Bulut - 21402408 - Section 2
+Kerem Ayöz - 21501569 - Section 1
+Musab Erayman - 21401025 - Section 3
+Ömer Faruk Karakaya - 21401431 - Section 3
+
 Project proposal can be found [here](https://github.com/NemoMusic/Nemo/blob/master/Docs/Proposal.pdf).
